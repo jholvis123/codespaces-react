@@ -1,0 +1,43 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#6ee7b7;
+  --muted:#9aa6b2;
+  --glass: rgba(255,255,255,0.03);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e6eef6;background:linear-gradient(180deg,#071029 0%, #071224 60%);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.card{width:100%;max-width:880px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:28px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+.hero{display:flex;flex-direction:column;align-items:center;gap:8px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,0.02);text-align:center}
+.hero-left h1{margin:0;font-size:28px;color:var(--accent);letter-spacing:0.2px}
+.role{margin:6px 0 0;color:var(--muted)}
+.hero-right{text-align:center;color:var(--muted);margin-top:6px}
+.avatar-container{width:120px;height:120px;border-radius:50%;overflow:hidden;display:block;margin:0 auto 10px;border:3px solid rgba(110,231,183,0.12);box-shadow:0 8px 22px rgba(2,6,23,0.6)}
+.avatar{width:140%;height:auto;display:block;transform:translateX(-20%) translateY(-8%) scale(1.15);object-fit:cover;object-position:center;border-radius:0}
+.cert strong{color:#cde9d7}
+
+.about,.experience,.skills,.contact{padding:18px 0;border-bottom:1px dashed rgba(255,255,255,0.02);text-align:center}
+.about p{margin:8px 0 0;color:#d7e6ef}
+.experience .item h3{margin:0;color:#fff}
+.period{color:var(--muted);margin:6px 0}
+.experience .item ul{margin:8px 0 0;padding-left:20px;text-align:left;display:inline-block}
+.skills .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0;justify-content:center}
+.chips li{background:var(--glass);padding:8px 12px;border-radius:999px;color:#cfe8df;border:1px solid rgba(255,255,255,0.02);font-size:13px}
+.contact em{color:var(--accent)}
+.footer{padding-top:14px;color:var(--muted);font-size:13px;text-align:center}
+.small{font-size:12px;color:#98a7b2;margin-top:6px}
+
+@media (max-width:700px){
+  body{padding:20px}
+  .card{padding:18px}
+  .hero{gap:6px}
+  .experience .item ul{display:block;margin-left:0;padding-left:18px}
+}
+
+@media print{
+  body{background:white;color:black;display:block}
+  .card{box-shadow:none;border:0}
+  .hero-left h1{color:black}
+}
